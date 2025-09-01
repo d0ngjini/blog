@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/react';
+import Navigation from './components/Navigation';
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -11,10 +12,10 @@ export const metadata: Metadata = {
     canonical: '/'
   },
   title: {
-    default: 'John Smith',
-    template: '%s | John Smith'
+    default: 'd0ngjini',
+    template: '%s | dong'
   },
-  description: 'My portfolio, blog, and personal website.'
+  description: 'About Me d0ngjini'
 };
 
 export default function RootLayout({
@@ -27,6 +28,7 @@ export default function RootLayout({
       <body className="antialiased tracking-tight">
         <div className="min-h-screen flex flex-col justify-between pt-0 md:pt-8 p-8 dark:bg-zinc-950 bg-white text-gray-900 dark:text-zinc-200">
           <main className="max-w-[60ch] mx-auto w-full space-y-6">
+            <Navigation />
             {children}
           </main>
           <Footer />
@@ -39,10 +41,9 @@ export default function RootLayout({
 
 function Footer() {
   const links = [
-    { name: '@johnsmith', url: 'https://x.com/johnsmith' },
-    { name: 'youtube', url: 'https://www.youtube.com/@johnsmith' },
-    { name: 'linkedin', url: 'https://www.linkedin.com/in/johnsmith' },
-    { name: 'github', url: 'https://github.com/johnsmith' }
+    { name: 'instagram', url: 'https://www.instagram.com/deedee_cardeeo?igsh=bHF0MzNqaWNhcnZ5&utm_source=qr' },
+    { name: 'tistory', url: 'https://djgohigh.tistory.com/' },
+    { name: 'github', url: 'https://github.com/d0ngjini' }
   ];
 
   return (
